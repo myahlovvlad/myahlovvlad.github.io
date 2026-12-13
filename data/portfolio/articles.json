@@ -1,0 +1,128 @@
+[
+  {
+    "id": "LOG-001",
+    "route": "/writing/mpr.html",
+    "category": "method",
+    "project": null,
+    "title": {
+      "ru": "Minimum Publishable Research",
+      "en": "Minimum Publishable Research"
+    },
+    "summary": {
+      "ru": "Критерии достаточности научного результата.",
+      "en": "Criteria for sufficient research evidence."
+    },
+    "tags": "MPR · R&D",
+    "source": "https://github.com/myahlovvlad/myahlovvlad.github.io/blob/main/writing/articles/minimum-publishable-research.ru.md",
+    "status": "existing essay",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-002",
+    "route": "/articles/enzyme-kinetics.html",
+    "category": "negative",
+    "project": "enzyme-kinetics",
+    "title": {
+      "ru": "Физические признаки ферментативной кинетики",
+      "en": "Physical descriptors in enzyme kinetics"
+    },
+    "summary": {
+      "ru": "Почему вычисление дополнительных дескрипторов не гарантирует улучшения модели.",
+      "en": "Why additional descriptors do not guarantee model improvement."
+    },
+    "tags": "kcat · Km · R²",
+    "source": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction/blob/main/docs/benchmarks/v2/README.md",
+    "status": "editorial note",
+    "date": null
+  },
+  {
+    "id": "LOG-003",
+    "route": "/articles/lcd-fsm.html",
+    "category": "architecture",
+    "project": "lcd-bitmap-ide",
+    "title": {
+      "ru": "LCD и конечный автомат в одном проекте",
+      "en": "LCD and finite-state machine in one project"
+    },
+    "summary": {
+      "ru": "Контракт между экраном, событием и состоянием.",
+      "en": "A contract between screen, event and state."
+    },
+    "tags": "HMI · FSM",
+    "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/CONCEPTUAL_MODEL.md",
+    "status": "editorial note",
+    "date": null
+  },
+  {
+    "id": "LOG-004",
+    "route": "/articles/quantum-workflow.html",
+    "category": "architecture",
+    "project": "q2sc",
+    "title": {
+      "ru": "От молекулы к квантовому заданию",
+      "en": "From molecule to quantum job"
+    },
+    "summary": {
+      "ru": "Подготовка структуры, вычисление и интерпретация — разные этапы.",
+      "en": "Structure preparation, computation and interpretation are distinct stages."
+    },
+    "tags": "PySCF · DFT",
+    "source": "https://github.com/myahlovvlad/q2sc-platform/blob/master/README.md",
+    "status": "editorial note",
+    "date": null
+  },
+  {
+    "id": "LOG-005",
+    "route": "/articles/virtual-instrument-runtime.html",
+    "category": "architecture",
+    "project": "instrument-lab",
+    "title": {
+      "ru": "Вычислительная модель виртуального прибора",
+      "en": "Computational model of a virtual instrument"
+    },
+    "summary": {
+      "ru": "Разделение интерфейса, модели и измерительного сигнала.",
+      "en": "Separating interface, model and measurement signal."
+    },
+    "tags": "UV/Vis · HPLC · GC",
+    "source": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/blob/main/docs/platform/runtime-uvvis.md",
+    "status": "editorial note",
+    "date": null
+  },
+  {
+    "id": "LOG-006",
+    "route": "/articles/learning-engineering.html",
+    "category": "method",
+    "project": "learning-engineering",
+    "title": {
+      "ru": "Проектирование научного обучения",
+      "en": "Designing scientific learning"
+    },
+    "summary": {
+      "ru": "Как связать учебную цель, модель, задание и оценивание.",
+      "en": "Connecting learning goals, models, tasks and assessment."
+    },
+    "tags": "4C/ID · MCP",
+    "source": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/references/course.md",
+    "status": "editorial note",
+    "date": null
+  },
+  {
+    "id": "LOG-007",
+    "route": "/articles/evidence-driven-firmware.html",
+    "category": "method",
+    "project": "lcd-bitmap-ide",
+    "title": {
+      "ru": "От наблюдения к доказательству: анализ встроенных систем",
+      "en": "From observation to evidence: embedded systems analysis"
+    },
+    "summary": {
+      "ru": "Независимый пример анализа поведения и проверяемых контрактов.",
+      "en": "An independent example of behavioural analysis and checkable contracts."
+    },
+    "tags": "FSM · Harness · Verification",
+    "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/CONCEPTUAL_MODEL.md",
+    "status": "editorial note",
+    "date": null
+  }
+]
