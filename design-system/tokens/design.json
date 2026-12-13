@@ -1,0 +1,47 @@
+{
+  "dark": {
+    "background": "#0B0C0E",
+    "surface": "#121519",
+    "foreground": "#E9EBED",
+    "accent": "#00CDB7",
+    "focus": "#FF6B35"
+  },
+  "light": {
+    "background": "#F6F5F1",
+    "surface": "#FFFFFF",
+    "foreground": "#141414",
+    "accent": "#1B3B6F",
+    "focus": "#B84028"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "motion": {
+    "micro": 100,
+    "fast": 160,
+    "standard": 240,
+    "navigation": 320,
+    "cinematic": 800,
+    "narrative": 1400
+  },
+  "typography": {
+    "display": "IBM Plex Sans Condensed",
+    "body": "Golos Text",
+    "editorial": "Lora",
+    "mono": "IBM Plex Mono"
+  },
+  "grid": {
+    "mobile": 4,
+    "tablet": 8,
+    "desktop": 12
+  }
+}
