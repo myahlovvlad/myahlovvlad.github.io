@@ -9,6 +9,8 @@ on:
       - 'llms.txt'
       - 'assets/projects/lcd-bitmap-ide/**'
       - 'scripts/seo_check.py'
+      - 'scripts/seo_geo.py'
+      - 'data/portfolio/**'
       - '.github/workflows/seo-audit.yml'
   push:
     branches: [main]
@@ -24,4 +26,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
       - name: Validate localized SEO and media
-        run: python scripts/seo_check.py
+        run: |
+          python scripts/seo_check.py
+          python scripts/seo_geo.py

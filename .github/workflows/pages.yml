@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+      - name: Build and validate static SEO/GEO metadata
+        run: python scripts/seo_geo.py --write
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

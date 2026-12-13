@@ -1,7 +1,9 @@
 name: Notify search indexes
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Deploy static portfolio to GitHub Pages"]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -10,12 +12,21 @@ permissions:
 
 jobs:
   notify:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Notify IndexNow
+        with:
+          ref: main
+      - name: Ensure deployment corresponds to current main
+        env:
+          EVENT: ${{ github.event_name }}
+          DEPLOYED_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
-          KEY=$(cat 0b3202d8d9c6eca67a6691ccbd19fd4d.txt)
-          curl --fail --silent --show-error "https://api.indexnow.org/indexnow?url=https%3A%2F%2Fmyahlovvlad.github.io%2F&key=${KEY}"
-          curl --fail --silent --show-error "https://api.indexnow.org/indexnow?url=https%3A%2F%2Fmyahlovvlad.github.io%2Fprojects%2Flcd-bitmap-ide.html&key=${KEY}"
-          curl --fail --silent --show-error "https://api.indexnow.org/indexnow?url=https%3A%2F%2Fmyahlovvlad.github.io%2Fru%2F&key=${KEY}"
+          if [ "$EVENT" = "workflow_run" ] && [ "$(git rev-parse HEAD)" != "$DEPLOYED_SHA" ]; then
+            echo "A newer revision is present; wait for its deployment event."
+            echo "SKIP_NOTIFY=1" >> "$GITHUB_ENV"
+          fi
+      - name: Submit canonical sitemap URLs to IndexNow
+        if: env.SKIP_NOTIFY != '1'
+        run: python scripts/indexnow_submit.py
