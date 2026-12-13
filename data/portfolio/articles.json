@@ -124,5 +124,184 @@
     "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/CONCEPTUAL_MODEL.md",
     "status": "editorial note",
     "date": null
+  },
+  {
+    "id": "LOG-008",
+    "route": "/articles/ai-assisted-engineering.html",
+    "category": "method",
+    "project": null,
+    "title": {
+      "ru": "Инженерная культура в эпоху искусственного интеллекта: от постановки задачи до воспроизводимого результата",
+      "en": "Engineering Culture in the Age of AI: From Problem Definition to Reproducible Results"
+    },
+    "summary": {
+      "ru": "Предметный анализ, архитектурные решения, AI-агенты и воспроизводимая проверка научного ПО.",
+      "en": "Domain analysis, architectural decisions, AI agents and reproducible scientific software verification."
+    },
+    "tags": "AI · ADR · FSM · Python · Rust · UV/Vis",
+    "status": "existing essay",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-009",
+    "route": "/articles/lcd-idea-to-product.html",
+    "category": "architecture",
+    "project": "lcd-bitmap-ide",
+    "title": {
+      "ru": "LCD-bitmap IDE: От редактора LCD к инженерному продукту",
+      "en": "LCD-bitmap IDE: From LCD editor to engineering product"
+    },
+    "summary": {
+      "ru": "Экраны и логика кнопок часто проектируются раздельно; цель — единый .lcdproj.",
+      "en": "Screens and button logic are often designed separately; the goal is a single .lcdproj."
+    },
+    "tags": "LCD-bitmap IDE · R&D",
+    "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/RELEASE_HISTORY.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-010",
+    "route": "/articles/q2sc-idea-to-product.html",
+    "category": "architecture",
+    "project": "q2sc",
+    "title": {
+      "ru": "Q2SC: От молекулярной модели к рабочему процессу",
+      "en": "Q2SC: From molecular model to research workflow"
+    },
+    "summary": {
+      "ru": "Разрозненные программы подготовки структуры, расчёта и визуализации усложняют воспроизведение.",
+      "en": "Separate structure preparation, computation and visualization complicate reproducibility."
+    },
+    "tags": "Q2SC · R&D",
+    "source": "https://github.com/myahlovvlad/q2sc-platform/blob/master/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-011",
+    "route": "/articles/virtual-lab-idea-to-product.html",
+    "category": "architecture",
+    "project": "instrument-lab",
+    "title": {
+      "ru": "Interactive Instrument Lab: От отдельных симуляторов к виртуальной лаборатории",
+      "en": "Interactive Instrument Lab: From individual simulators to a virtual laboratory"
+    },
+    "summary": {
+      "ru": "Доступ к лабораторным приборам ограничен временем и расходными материалами.",
+      "en": "Instrument access is constrained by time and consumables."
+    },
+    "tags": "Interactive Instrument Lab · R&D",
+    "source": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-012",
+    "route": "/articles/learning-studio-idea-to-product.html",
+    "category": "architecture",
+    "project": "learning-engineering",
+    "title": {
+      "ru": "Learning Engineering Studio: От методики к агентскому инструменту",
+      "en": "Learning Engineering Studio: From methodology to an agent tool"
+    },
+    "summary": {
+      "ru": "Учебный текст, модель и оценивание часто разрабатываются отдельно.",
+      "en": "Instructional text, models and assessment are often designed separately."
+    },
+    "tags": "Learning Engineering Studio · R&D",
+    "source": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-013",
+    "route": "/articles/model-compiler-idea-to-product.html",
+    "category": "architecture",
+    "project": "scientific-model-compiler",
+    "title": {
+      "ru": "Scientific Model Compiler: Одна модель для расчёта и визуализации",
+      "en": "Scientific Model Compiler: One model for computation and visualization"
+    },
+    "summary": {
+      "ru": "Отдельно реализованные график, анимация и расчёт могут расходиться.",
+      "en": "Independently implemented plots, animations and computations can diverge."
+    },
+    "tags": "Scientific Model Compiler · R&D",
+    "source": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-014",
+    "route": "/articles/enzyme-idea-to-research.html",
+    "category": "architecture",
+    "project": "enzyme-kinetics",
+    "title": {
+      "ru": "EnzymeKinetics: От гипотезы к проверяемому исследованию",
+      "en": "EnzymeKinetics: From hypothesis to inspectable research"
+    },
+    "summary": {
+      "ru": "Физические признаки могут повысить точность прогноза кинетики — это гипотеза, а не исходное допущение об успехе.",
+      "en": "Physical descriptors may improve kinetic prediction: a hypothesis, not assumed success."
+    },
+    "tags": "EnzymeKinetics · R&D",
+    "source": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-015",
+    "route": "/articles/chemistry-course-idea-to-product.html",
+    "category": "architecture",
+    "project": "computational-chemistry-course",
+    "title": {
+      "ru": "Computational Chemistry Course: От учебного вопроса к исследовательскому практикуму",
+      "en": "Computational Chemistry Course: From learning question to research lab"
+    },
+    "summary": {
+      "ru": "Несвязанные упражнения не гарантируют перенос навыков между дисциплинами.",
+      "en": "Disconnected exercises do not guarantee transfer between disciplines."
+    },
+    "tags": "Computational Chemistry Course · R&D",
+    "source": "https://github.com/myahlovvlad/Computational-chemistry_course/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-016",
+    "route": "/articles/ai-spectrophotometer-software.html",
+    "category": "method",
+    "project": "instrument-lab",
+    "title": {
+      "ru": "Разработка кроссплатформенного ПО спектрофотометра с AI",
+      "en": "Developing cross-platform spectrophotometer software with AI"
+    },
+    "summary": {
+      "ru": "Автор сообщает об участии в разработке ПО управления спектрофотометрами. Общий процесс сверён с внутренней документацией. Здесь нет закрытых исходников, команд, отчётов и названий внутренних продуктов. Независимый публичный симулятор иллюстрирует подход, но не является коммерческим ПО.",
+      "en": "The author reports involvement in spectrophotometer control software development. General process was checked against internal documentation. No restricted source, commands, reports or internal product names are disclosed. The independent public simulator illustrates the approach, not commercial software."
+    },
+    "tags": "UV/Vis · AI · Rust · HAL",
+    "source": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/blob/main/docs/platform/runtime-uvvis.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-017",
+    "route": "/articles/codex-renode-firmware.html",
+    "category": "method",
+    "project": "lcd-bitmap-ide",
+    "title": {
+      "ru": "Реверс-инжиниринг прошивки с Codex, Renode и LCD-bitmap IDE",
+      "en": "Firmware reverse engineering with Codex, Renode and LCD-bitmap IDE"
+    },
+    "summary": {
+      "ru": "Исследовательские репозитории документируют виртуальные стенды Renode, захват кадров LCD и журналов, отдельные редактируемые модели поведения. Это не доказательство универсального автоматического восстановления прошивок. Публикуется общий метод, без коммерческих образов, команд и внутренних аппаратных сведений.",
+      "en": "Research repositories document Renode virtual benches, LCD-frame and log capture, and separate editable behaviour models. This is not evidence of universal automated firmware recovery. The general method is published without commercial images, commands or internal hardware details."
+    },
+    "tags": "Codex · Renode · FSM · Harness",
+    "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/README.md",
+    "status": "editorial overview",
+    "date": "2026-12-13"
   }
 ]
