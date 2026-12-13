@@ -7,3 +7,9 @@
 - Author supplied public professional email and LinkedIn profile on 2026-12-13. Published as clickable contact links on RU/EN home, about and collaboration pages; existing GitHub and ResearchGate links retained. Email deliverability and LinkedIn availability not independently tested.
 - Fonts currently loaded from Google Fonts, not self-hosted WOFF2; local hosting and license verification pending. Native HTML/CSS/JS (shadcn/Material interaction principles, not React components). Molecule is an illustrative SVG water geometry with reversible perspective motion, not WebGL/PBR renderer or orbital calculation. Full English MPR translation pending; English summary explicitly labeled.
 - No browser, WCAG, Core Web Vitals, or visual regression results claimed. Verify deployment and browser acceptance separately. No invented DOI, metrics, release status or hardware qualifications.
+
+## Project and articles extension (2026-12-13)
+
+- Eight existing public product pages retained; portfolio site added to main catalog; CardVault and UI/UX Audit listed separately in archive/initiatives, preserving previous core-portfolio decision. UI/UX Audit has only README; no release or demo invented. Private repositories, employer-related firmware and third-party brand work remain excluded.
+- Dedicated /articles/ and /ru/articles/ indexes; six new bilingual editorial notes with source and project links; existing MPR retained. English MPR remains a summary. No claims of peer review or independent validation.
+- Sitemap and JSON registries updated. Browser regression not executed. External link availability beyond inspected documentation not independently tested.

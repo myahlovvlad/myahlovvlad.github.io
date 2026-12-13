@@ -198,5 +198,83 @@
       "ru": "Личный справочный хаб, не универсальная платформа разработки.",
       "en": "Personal reference hub, not a general development platform."
     }
+  },
+  {
+    "id": "portfolio-site",
+    "route": "/projects/portfolio-site.html",
+    "name": "Scientific R&D Portfolio",
+    "repository": "https://github.com/myahlovvlad/myahlovvlad.github.io",
+    "branch": "main",
+    "status": {
+      "ru": "Публичный сайт",
+      "en": "Public website"
+    },
+    "description": {
+      "ru": "Двуязычный сайт с дизайн-системой, архивом статей и реестром научно-инженерных проектов.",
+      "en": "Bilingual website with a design system, article archive and scientific-engineering project registry."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/myahlovvlad.github.io/blob/main/docs/design/DESIGN-SPECIFICATION.md",
+      "en": "https://github.com/myahlovvlad/myahlovvlad.github.io/blob/main/docs/design/DESIGN-SPECIFICATION.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/myahlovvlad.github.io/archive/refs/heads/main.zip",
+    "demo": "/projects/portfolio-site.html#demo",
+    "limitations": {
+      "ru": "Доступность и визуальная регрессия требуют инструментальной проверки.",
+      "en": "Accessibility and visual regression require instrumental checks."
+    },
+    "archive": false
+  },
+  {
+    "id": "cardvault",
+    "route": "/projects/cardvault.html",
+    "name": "CardVault",
+    "repository": "https://github.com/myahlovvlad/card-vault-tauri",
+    "branch": "main",
+    "status": {
+      "ru": "Архивный проект",
+      "en": "Archived in portfolio"
+    },
+    "description": {
+      "ru": "Локальная электронная визитница: OCR, QR/vCard, поиск и экспорт.",
+      "en": "Local business-card organizer with OCR, QR/vCard, search and export."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/card-vault-tauri/blob/main/README.md",
+      "en": "https://github.com/myahlovvlad/card-vault-tauri/blob/main/README.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/card-vault-tauri/archive/refs/heads/main.zip",
+    "demo": "/projects/cardvault.html#demo",
+    "limitations": {
+      "ru": "Облачная синхронизация и CRM-интеграции не реализованы. Нативные сборки зависят от платформы.",
+      "en": "Cloud sync and CRM integrations are not implemented. Native builds depend on platform."
+    },
+    "archive": true
+  },
+  {
+    "id": "ui-ux-audit",
+    "route": "/projects/ui-ux-audit.html",
+    "name": "UI/UX Audit & Redesign",
+    "repository": "https://github.com/myahlovvlad/UI-UX-audit-redesign",
+    "branch": "main",
+    "status": {
+      "ru": "Инициатива · исходный README",
+      "en": "Initiative · initial README"
+    },
+    "description": {
+      "ru": "Публичная заготовка проекта аудита интерфейсов. В репозитории пока только README.",
+      "en": "Public initial repository for an interface audit initiative; currently README only."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/UI-UX-audit-redesign/blob/main/README.md",
+      "en": "https://github.com/myahlovvlad/UI-UX-audit-redesign/blob/main/README.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/UI-UX-audit-redesign/archive/refs/heads/main.zip",
+    "demo": null,
+    "limitations": {
+      "ru": "Реализация, методика аудита, демонстрация и релиз не подтверждены.",
+      "en": "Implementation, audit method, demonstration and release are not documented."
+    },
+    "archive": true
   }
 ]
