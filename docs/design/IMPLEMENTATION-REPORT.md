@@ -13,3 +13,9 @@
 - Eight existing public product pages retained; portfolio site added to main catalog; CardVault and UI/UX Audit listed separately in archive/initiatives, preserving previous core-portfolio decision. UI/UX Audit has only README; no release or demo invented. Private repositories, employer-related firmware and third-party brand work remain excluded.
 - Dedicated /articles/ and /ru/articles/ indexes; six new bilingual editorial notes with source and project links; existing MPR retained. English MPR remains a summary. No claims of peer review or independent validation.
 - Sitemap and JSON registries updated. Browser regression not executed. External link availability beyond inspected documentation not independently tested.
+
+## Editorial and evidence expansion — 2026-12-13
+
+- Added seven product evolution reviews and two AI-assisted engineering methodology articles in RU/EN; preserved concurrent engineering-culture essay. Business benefits explicitly hypotheses until measured. Private/employer-related repository content reviewed for general context; no restricted details published.
+- Biography links public dated articles and external mentions, distinguishes author-reported education and experience from verifiable public artifacts; no invented credential or personal contribution.
+- Skills library distinguishes two documented skills and one MCP-enabled application. Installation examples and boundaries included. llms.txt replaced outdated directory with current public evidence and machine-readable registries.

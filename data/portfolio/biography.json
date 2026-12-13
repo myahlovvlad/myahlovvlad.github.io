@@ -1,0 +1,112 @@
+[
+  {
+    "period": "2017–2021",
+    "title": {
+      "ru": "Биотехнология и аналитическая химия",
+      "en": "Biotechnology and analytical chemistry"
+    },
+    "desc": {
+      "ru": "Высшее образование в области фармацевтической биотехнологии (по сведениям автора). Предметная основа: химические методы, измерения, моделирование и лабораторная практика. Диплом и точная квалификация отдельно не верифицированы.",
+      "en": "Higher education in pharmaceutical biotechnology (author-provided). Domain foundations: chemical methods, measurement, modelling and laboratory practice. Diploma and exact credential have not been independently verified."
+    },
+    "refs": [
+      [
+        "ResearchGate",
+        "https://www.researchgate.net/institution/Saint-Petersburg-State-Chemical-Pharmaceutical-Academy/members"
+      ]
+    ],
+    "status": "self-reported"
+  },
+  {
+    "period": "2022–2023",
+    "title": {
+      "ru": "Научно-техническое образование и экспертная работа",
+      "en": "STEM education and expert work"
+    },
+    "desc": {
+      "ru": "Авторская публикация от 5 июня 2022 года описывает гидропонную систему, созданную школьниками при участии преподавателей Академии цифровых технологий. В материалах проекта «Россия — страна учёных» Влад Мяхлов назван одним из экспертов конференции «БиоХим-2023».",
+      "en": "An authored article dated 5 June 2022 describes a hydroponic system built by students with educators at the Academy of Digital Technologies. The Russia — Country of Scientists project names Vlad Myahlov among the experts of BioChem-2023."
+    },
+    "refs": [
+      [
+        "Гидропонная система / Hydroponics",
+        "https://vc.ru/education/436476-opyt-sozdaniya-shkolnikami-gidroponnoi-sistemy"
+      ],
+      [
+        "БиоХим-2023 / BioChem-2023",
+        "https://scientifictravels.ru/media"
+      ]
+    ],
+    "status": "public"
+  },
+  {
+    "period": "2024",
+    "title": {
+      "ru": "Лабораторный химический анализ",
+      "en": "Laboratory chemical analysis"
+    },
+    "desc": {
+      "ru": "В открытом практикуме представлены методики лабораторного химического анализа и авторство Влада Андреевича Мяхлова. Наличие материала подтверждает предметную и методическую работу, но не является аккредитацией лаборатории или подтверждением всех заявленных навыков.",
+      "en": "A public chemical-analysis manual describes laboratory methods and attributes authorship to Vlad Myahlov. It supports domain and instructional work, not laboratory accreditation or independent certification of every skill."
+    },
+    "refs": [
+      [
+        "Практикум / Laboratory manual",
+        "https://www.researchgate.net/publication/380105992_Laboratornyj_praktikum_po_napravleniu_Himekspert_Laboratornyj_Himiceskij_Analiz_OKONCATELNOE"
+      ]
+    ],
+    "status": "public"
+  },
+  {
+    "period": "2024–2026",
+    "title": {
+      "ru": "Приборное ПО и инженерная верификация",
+      "en": "Instrument software and engineering verification"
+    },
+    "desc": {
+      "ru": "По сведениям автора, работа включает измерительные сценарии, разработку ПО управления спектрофотометрами, техническую документацию и проверку поведения. Внутренние репозитории подтверждают наличие соответствующих инженерных работ, но не позволяют независимо установить индивидуальный вклад. Публичное описание ограничено методологией; коммерческие исходники не публикуются.",
+      "en": "The author reports work on measurement workflows, spectrophotometer control software, technical documentation and behavioural verification. Internal repositories document engineering work but do not independently establish individual contribution. Public discussion is limited to methods; commercial source is not published."
+    },
+    "refs": [
+      [
+        "Метод / Method",
+        "/articles/ai-spectrophotometer-software.html"
+      ],
+      [
+        "Независимая модель / Independent model",
+        "/projects/instrument-lab.html"
+      ]
+    ],
+    "status": "restricted evidence"
+  },
+  {
+    "period": "2026",
+    "title": {
+      "ru": "AI-assisted Engineering и открытые инструменты",
+      "en": "AI-assisted engineering and public tools"
+    },
+    "desc": {
+      "ru": "Публичное сообщение автора описывает работу с Codex, Claude Code и GitHub при разработке кроссплатформенных приложений. LCD-bitmap IDE имеет открытый исходный код, историю релизов и опубликованные установщики. Learning Engineering Studio документирует Skill и локальный MCP. В открытых материалах различаются реализованные возможности и ещё не подтверждённые интеграции.",
+      "en": "The author's public account describes Codex, Claude Code and GitHub in cross-platform application development. LCD-bitmap IDE has public source, release history and installers. Learning Engineering Studio documents a skill and local MCP. Public material distinguishes implemented features from unconfirmed integrations."
+    },
+    "refs": [
+      [
+        "Сообщение автора / Author account",
+        "https://t-j.ru/vibe-coding-much/"
+      ],
+      [
+        "LCD-bitmap IDE",
+        "https://github.com/myahlovvlad/LCD-bitmap-IDE/releases"
+      ],
+      [
+        "Реверс-инжиниринг / Reverse engineering",
+        "/articles/codex-renode-firmware.html"
+      ],
+      [
+        "LLM в образовании / LLM in education",
+        "https://scientifictravels.ru/news/tpost/b6b97c8kl1-tehnologii-ispolzovaniya-llm-v-obuchenii"
+      ]
+    ],
+    "status": "public and self-reported"
+  }
+]
