@@ -6,6 +6,7 @@
 - [Russian portfolio](https://myahlovvlad.github.io/ru/)
 - [Professional biography and evidence](https://myahlovvlad.github.io/about/)
 - [Biography in Russian](https://myahlovvlad.github.io/ru/about/)
+- [Selected engineering results](https://myahlovvlad.github.io/#results)
 - [Projects](https://myahlovvlad.github.io/projects/)
 - [Research](https://myahlovvlad.github.io/research/)
 - [Articles](https://myahlovvlad.github.io/articles/)

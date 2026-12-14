@@ -226,32 +226,6 @@
     "archive": false
   },
   {
-    "id": "cardvault",
-    "route": "/projects/cardvault.html",
-    "name": "CardVault",
-    "repository": "https://github.com/myahlovvlad/card-vault-tauri",
-    "branch": "main",
-    "status": {
-      "ru": "Архивный проект",
-      "en": "Archived in portfolio"
-    },
-    "description": {
-      "ru": "Локальная электронная визитница: OCR, QR/vCard, поиск и экспорт.",
-      "en": "Local business-card organizer with OCR, QR/vCard, search and export."
-    },
-    "documentation": {
-      "ru": "https://github.com/myahlovvlad/card-vault-tauri/blob/main/README.md",
-      "en": "https://github.com/myahlovvlad/card-vault-tauri/blob/main/README.md"
-    },
-    "sourceZip": "https://github.com/myahlovvlad/card-vault-tauri/archive/refs/heads/main.zip",
-    "demo": "/projects/cardvault.html#demo",
-    "limitations": {
-      "ru": "Облачная синхронизация и CRM-интеграции не реализованы. Нативные сборки зависят от платформы.",
-      "en": "Cloud sync and CRM integrations are not implemented. Native builds depend on platform."
-    },
-    "archive": true
-  },
-  {
     "id": "ui-ux-audit",
     "route": "/projects/ui-ux-audit.html",
     "name": "UI/UX Audit & Redesign",

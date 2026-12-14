@@ -1,6 +1,6 @@
 # Portfolio Media Evidence Requests
 
-The portfolio should use real engineering evidence, not stock images or decorative AI illustrations. This file lists the media that would materially strengthen the current pages.
+The portfolio should use real engineering evidence, not stock images or decorative AI illustrations. CardVault is excluded; no media is requested for it. Prefer one real result, a short capture, and a versioned test artifact over additional descriptions. Each submission should identify the project, version/commit, scenario, expected and actual output, and permission to publish. This file lists the media that would materially strengthen the current pages.
 
 ## Priority 1 — SpectroNex / scientific instrument control
 
@@ -134,20 +134,6 @@ Useful visuals:
 2. Bioreactor/process simulation plot.
 3. Knowledge-system structure or ontology view.
 4. COBRA/SBML or OMICS workflow diagram.
-
-## Priority 3 — CardVault
-
-Target: `/projects/cardvault.html`.
-
-Useful visuals:
-
-1. Business-card photo import with synthetic/demo card.
-2. OCR review/confirmation screen.
-3. Contact catalog/folders view.
-4. My Cards QR/vCard exchange screen.
-5. Mobile screenshot from Android build.
-
-Use only synthetic/demo contact details.
 
 ## Foundation / Tilda migration
 
