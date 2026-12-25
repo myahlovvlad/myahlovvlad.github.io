@@ -1,0 +1,28 @@
+claim_id,project,claim_short,source_visibility,evidence_ceiling,publication_state,next_gate
+LCD-001,LCD-bitmap IDE,LCD editor and .lcdproj,public,E1,PUBLIC_CANDIDATE,release and demo verification
+LCD-002,LCD-bitmap IDE,FSM and physical controls,public_plus_user_screenshot,E1,MEDIA_INTAKE,asset metadata and behavior test
+LCD-003,LCD-bitmap IDE,RU EN ZH text registry,user_screenshot,E1,MEDIA_INTAKE,verify export
+LCD-004,LCD-bitmap IDE,platform installers described,public,E1,PUBLIC_CANDIDATE,check release artifacts
+LCD-005,LCD-bitmap IDE,demo project counters,user_screenshot,E1,MEDIA_INTAKE,caption and version
+LCD-006,LCD-bitmap IDE,unbound FSM diagnostic,user_screenshot,E1,MEDIA_INTAKE,document warnings
+SNX-001,SpectroNex,Python and Rust coexist,private,E1,PERMISSION_REQUIRED,employer approval
+SNX-002,SpectroNex,spectrum workflow migration incomplete,private,E1,PERMISSION_REQUIRED,hardware demo
+SNX-003,SpectroNex,hardware test candidates,private,E2_candidate,PERMISSION_REQUIRED,inspect protocol
+SNX-004,SpectroNex,full native qualification complete,private,none,BLOCKED,not publishable
+SNX-005,SpectroNex,real scan video reported,user_statement,unassigned,MEDIA_INTAKE,obtain video
+EC-001,ECROS-5300,reconstruction and verification artifacts,private,E2_candidate,PERMISSION_REQUIRED,verify artifacts and rights
+EC-002,ECROS-5300,comparative test reported,user_statement,E3_pending,PERMISSION_REQUIRED,digitize protocol
+EC-003,ECROS-5300,response improvement reported,user_statement,E3_pending,PERMISSION_REQUIRED,timing evidence
+EC-004,ECROS-5300,full hardware acceptance both models,private,none,BLOCKED,separate test records
+LAB-001,LabMan,two modified APROM variants,private,E1,PERMISSION_REQUIRED,IP review
+LAB-002,LabMan,8051 emulator LCD frames,private,E2_candidate,PERMISSION_REQUIRED,reproduce test
+LAB-003,LabMan,hardware boot and pump speed reported,user_statement,E3_pending,PERMISSION_REQUIRED,hardware record
+LAB-004,LabMan,physical flow qualified,private,none,BLOCKED,not verified
+LAB-005,LabMan,browser v3 equals HEX execution,private,none,BLOCKED,explicitly false
+BRG-001,SpectroBridge,packet handling and Excel mapping,private,E1,PERMISSION_REQUIRED,approved demo
+BRG-002,SpectroBridge,cross-platform build workflows,private,E1,PERMISSION_REQUIRED,verify CI and installs
+MOL-001,MoleculeLab,local T01 workflow,public,E1,PUBLIC_CANDIDATE,reproduce run
+MOL-002,MoleculeLab,all compute engines validated,public,none,BLOCKED,not supported
+ENZ-001,EnzymeKinetics,kcat R2 baseline versus physical v2,public,E2_candidate,PUBLIC_CANDIDATE,verify benchmark source
+ENZ-002,EnzymeKinetics,Km R2 baseline versus physical v2,public,E2_candidate,PUBLIC_CANDIDATE,verify seed and split
+ENZ-003,EnzymeKinetics,experimentally validated kcat,public,none,BLOCKED,not supported
