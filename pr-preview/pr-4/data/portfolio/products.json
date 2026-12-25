@@ -1,0 +1,254 @@
+[
+  {
+    "id": "lcd-bitmap-ide",
+    "route": "/projects/lcd-bitmap-ide.html",
+    "name": "LCD-bitmap IDE",
+    "repository": "https://github.com/myahlovvlad/LCD-bitmap-IDE",
+    "branch": "main",
+    "status": {
+      "ru": "Релиз v0.1.21",
+      "en": "Release v0.1.21"
+    },
+    "description": {
+      "ru": "Редактор монохромных LCD, конечных автоматов и физических органов управления в одном проекте .lcdproj.",
+      "en": "Design monochrome LCD screens, finite-state machines and physical controls in one .lcdproj file."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/START_HERE.ru.md",
+      "en": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/START_HERE.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/LCD-bitmap-IDE/archive/refs/heads/main.zip",
+    "demo": "/projects/lcd-bitmap-ide.html#demo",
+    "limitations": {
+      "ru": "Не выполняет физические измерения. Renode и отдельная интеграция Codex — направления развития, не заявленные функции релиза.",
+      "en": "Does not acquire physical measurements. Renode and dedicated Codex integration are planned work, not released features."
+    }
+  },
+  {
+    "id": "q2sc",
+    "route": "/projects/q2sc.html",
+    "name": "Q2SC",
+    "repository": "https://github.com/myahlovvlad/q2sc-platform",
+    "branch": "master",
+    "status": {
+      "ru": "Исследовательская alpha",
+      "en": "Research alpha"
+    },
+    "description": {
+      "ru": "Подготовка молекул, задания HF/DFT, спектральные профили и хемометрический анализ.",
+      "en": "Molecule preparation, HF/DFT jobs, spectral profiles and chemometric analysis."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/q2sc-platform/blob/master/README.md",
+      "en": "https://github.com/myahlovvlad/q2sc-platform/blob/master/README.en.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/q2sc-platform/archive/refs/heads/master.zip",
+    "demo": "/projects/q2sc.html#demo",
+    "limitations": {
+      "ru": "Профиль по умолчанию — один газофазный конформер; QSAR-матрица демонстрационная. Для раствора и абсолютных спектров нужна отдельная валидация.",
+      "en": "Default profile is one gas-phase conformer; QSAR calibration is demonstrative. Solution and absolute spectral predictions require validation."
+    }
+  },
+  {
+    "id": "enzyme-kinetics",
+    "route": "/projects/enzyme-kinetics.html",
+    "name": "EnzymeKinetics-Prediction",
+    "repository": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction",
+    "branch": "main",
+    "status": {
+      "ru": "Исследование · v0.3.0",
+      "en": "Research · v0.3.0"
+    },
+    "description": {
+      "ru": "Сравнение моделей kcat и Km с физическими дескрипторами активного центра.",
+      "en": "Comparison of kcat and Km models with active-site physical descriptors."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction/blob/main/docs/TRAINING.md",
+      "en": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction/blob/main/docs/TRAINING.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/EnzymeKinetics-Prediction/archive/refs/heads/main.zip",
+    "demo": "/projects/enzyme-kinetics.html#demo",
+    "limitations": {
+      "ru": "Устойчивое улучшение не подтверждено; данные и веса не включены. Экспериментальная валидация kcat не выполнена.",
+      "en": "No robust improvement established; data and weights are not bundled. Experimental kcat validation is pending."
+    }
+  },
+  {
+    "id": "instrument-lab",
+    "route": "/projects/instrument-lab.html",
+    "name": "Interactive Instrument Lab",
+    "repository": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning",
+    "branch": "main",
+    "status": {
+      "ru": "Учебные прототипы · 0.2.0",
+      "en": "Educational prototypes · 0.2.0"
+    },
+    "description": {
+      "ru": "Автономные учебные модели УФ/Вид-спектрофотометра, ВЭЖХ и ГХ.",
+      "en": "Standalone educational models of UV/Vis, HPLC and GC instruments."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/blob/main/docs/platform/platform-shell.md",
+      "en": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/blob/main/docs/platform/platform-shell.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/Interactive-3D-vizualise-learning/archive/refs/heads/main.zip",
+    "demo": "/projects/instrument-lab.html#demo",
+    "limitations": {
+      "ru": "Учебные модели; экспериментальная валидация отсутствует. Не заменяют лабораторную методику.",
+      "en": "Educational models; experimental validation is absent. Not a laboratory procedure replacement."
+    }
+  },
+  {
+    "id": "learning-engineering",
+    "route": "/projects/learning-engineering.html",
+    "name": "Learning Engineering Studio",
+    "repository": "https://github.com/myahlovvlad/Learning-engineering-studio",
+    "branch": "main",
+    "status": {
+      "ru": "Документированная версия 2.5.0",
+      "en": "Documented version 2.5.0"
+    },
+    "description": {
+      "ru": "Агентский инструмент для проектирования курсов, учебных лабораторий и научного контента.",
+      "en": "Agent skill for designing courses, virtual labs and scientific content."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/references/installation.md",
+      "en": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/references/installation.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/Learning-engineering-studio/archive/refs/heads/main.zip",
+    "demo": "/projects/learning-engineering.html#demo",
+    "limitations": {
+      "ru": "Совместимость зависит от агентской среды; облачная установка не гарантируется.",
+      "en": "Compatibility depends on the agent environment; cloud installation is not guaranteed."
+    }
+  },
+  {
+    "id": "scientific-model-compiler",
+    "route": "/projects/scientific-model-compiler.html",
+    "name": "Scientific Model Compiler",
+    "repository": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab",
+    "branch": "main",
+    "status": {
+      "ru": "Исследовательская разработка",
+      "en": "Research development"
+    },
+    "description": {
+      "ru": "Декларативные физические модели, расчётный runtime и сборка интерактивных учебных материалов.",
+      "en": "Declarative physical models, numerical runtime and interactive learning material generation."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/blob/main/skills/interactive-physics-lab/references/compiler.md",
+      "en": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/blob/main/skills/interactive-physics-lab/references/compiler.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/archive/refs/heads/main.zip",
+    "demo": "/projects/scientific-model-compiler.html#demo",
+    "limitations": {
+      "ru": "Полноценная браузерная и медиаприёмка отдельных возможностей ещё требуется; не является универсальным CAE.",
+      "en": "Full browser and media acceptance remains pending for some features; not a general CAE system."
+    }
+  },
+  {
+    "id": "computational-chemistry-course",
+    "route": "/projects/computational-chemistry-course.html",
+    "name": "Computational Chemistry Course",
+    "repository": "https://github.com/myahlovvlad/Computational-chemistry_course",
+    "branch": "main",
+    "status": {
+      "ru": "Разработка · выпуск не завершён",
+      "en": "In development · release pending"
+    },
+    "description": {
+      "ru": "Учебный маршрут от химической структуры к вычислительному исследованию и лабораторной проверке.",
+      "en": "A learning path from chemical structure to computational investigation and laboratory verification."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/Computational-chemistry_course/blob/main/programm/COURSE_BLUEPRINT.md",
+      "en": "https://github.com/myahlovvlad/Computational-chemistry_course/blob/main/programm/COURSE_BLUEPRINT.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/Computational-chemistry_course/archive/refs/heads/main.zip",
+    "demo": "/projects/computational-chemistry-course.html#demo",
+    "limitations": {
+      "ru": "Независимая рецензия, студенческий пилот и Stepik testing не завершены.",
+      "en": "Independent review, student pilot and Stepik testing are not complete."
+    }
+  },
+  {
+    "id": "site-hub",
+    "route": "/projects/site-hub.html",
+    "name": "Site Hub",
+    "repository": "https://github.com/myahlovvlad/site-hub",
+    "branch": "main",
+    "status": {
+      "ru": "Публичный хаб",
+      "en": "Public hub"
+    },
+    "description": {
+      "ru": "Личный каталог инструментов сборки сайтов и визуальных референсов.",
+      "en": "Personal collection of site-building tools and visual references."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/site-hub/blob/main/README.md",
+      "en": "https://github.com/myahlovvlad/site-hub/blob/main/README.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/site-hub/archive/refs/heads/main.zip",
+    "demo": "/projects/site-hub.html#demo",
+    "limitations": {
+      "ru": "Личный справочный хаб, не универсальная платформа разработки.",
+      "en": "Personal reference hub, not a general development platform."
+    }
+  },
+  {
+    "id": "portfolio-site",
+    "route": "/projects/portfolio-site.html",
+    "name": "Scientific R&D Portfolio",
+    "repository": "https://github.com/myahlovvlad/myahlovvlad.github.io",
+    "branch": "main",
+    "status": {
+      "ru": "Публичный сайт",
+      "en": "Public website"
+    },
+    "description": {
+      "ru": "Двуязычный сайт с дизайн-системой, архивом статей и реестром научно-инженерных проектов.",
+      "en": "Bilingual website with a design system, article archive and scientific-engineering project registry."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/myahlovvlad.github.io/blob/main/docs/design/DESIGN-SPECIFICATION.md",
+      "en": "https://github.com/myahlovvlad/myahlovvlad.github.io/blob/main/docs/design/DESIGN-SPECIFICATION.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/myahlovvlad.github.io/archive/refs/heads/main.zip",
+    "demo": "/projects/portfolio-site.html#demo",
+    "limitations": {
+      "ru": "Доступность и визуальная регрессия требуют инструментальной проверки.",
+      "en": "Accessibility and visual regression require instrumental checks."
+    },
+    "archive": false
+  },
+  {
+    "id": "ui-ux-audit",
+    "route": "/projects/ui-ux-audit.html",
+    "name": "UI/UX Audit & Redesign",
+    "repository": "https://github.com/myahlovvlad/UI-UX-audit-redesign",
+    "branch": "main",
+    "status": {
+      "ru": "Инициатива · исходный README",
+      "en": "Initiative · initial README"
+    },
+    "description": {
+      "ru": "Публичная заготовка проекта аудита интерфейсов. В репозитории пока только README.",
+      "en": "Public initial repository for an interface audit initiative; currently README only."
+    },
+    "documentation": {
+      "ru": "https://github.com/myahlovvlad/UI-UX-audit-redesign/blob/main/README.md",
+      "en": "https://github.com/myahlovvlad/UI-UX-audit-redesign/blob/main/README.md"
+    },
+    "sourceZip": "https://github.com/myahlovvlad/UI-UX-audit-redesign/archive/refs/heads/main.zip",
+    "demo": null,
+    "limitations": {
+      "ru": "Реализация, методика аудита, демонстрация и релиз не подтверждены.",
+      "en": "Implementation, audit method, demonstration and release are not documented."
+    },
+    "archive": true
+  }
+]

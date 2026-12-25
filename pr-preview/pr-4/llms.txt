@@ -1,0 +1,36 @@
+# Vlad Myahlov — Scientific R&D & Systems Engineering
+
+> Scientific software, computational chemistry, instrumentation, embedded HMI, scientific education and evidence-driven engineering. Public tools and research are distinguished from employer-associated methodology and unverified claims.
+
+- [English portfolio](https://myahlovvlad.github.io/)
+- [Russian portfolio](https://myahlovvlad.github.io/ru/)
+- [Professional biography and evidence](https://myahlovvlad.github.io/about/)
+- [Biography in Russian](https://myahlovvlad.github.io/ru/about/)
+- [Selected engineering results](https://myahlovvlad.github.io/#results)
+- [Projects](https://myahlovvlad.github.io/projects/)
+- [Research](https://myahlovvlad.github.io/research/)
+- [Articles](https://myahlovvlad.github.io/articles/)
+- [Skills & MCP](https://myahlovvlad.github.io/skills/)
+- [Collaboration](https://myahlovvlad.github.io/collaboration/)
+- [GitHub](https://github.com/myahlovvlad)
+- [LinkedIn](https://www.linkedin.com/in/vlad-myahlov-927b10330)
+
+## Public evidence and methods
+- [LCD-bitmap IDE](https://myahlovvlad.github.io/projects/lcd-bitmap-ide.html): public embedded HMI/FSM editor; v0.1.21 release and documented source.
+- [Q2SC](https://myahlovvlad.github.io/projects/q2sc.html): research alpha for computational chemistry; not scientifically validated for every application.
+- [EnzymeKinetics](https://myahlovvlad.github.io/projects/enzyme-kinetics.html): exploratory negative/mixed results; no robust improvement established.
+- [Virtual instruments](https://myahlovvlad.github.io/projects/instrument-lab.html): educational models, not qualified instruments.
+- [Learning Engineering Studio](https://myahlovvlad.github.io/projects/learning-engineering.html): documented skill and local MCP.
+- [Scientific Model Compiler](https://myahlovvlad.github.io/projects/scientific-model-compiler.html): research development, validation limitations apply.
+- [Cross-platform instrument software methodology](https://myahlovvlad.github.io/articles/ai-spectrophotometer-software.html): public description of process, not employer-owned code or a commercial release.
+- [Codex and Renode methodology](https://myahlovvlad.github.io/articles/codex-renode-firmware.html): bounded method; unified integration and complete hardware equivalence are not established.
+- [Minimum Publishable Research](https://myahlovvlad.github.io/writing/mpr.html): author-proposed methodology, not a standard.
+
+## Machine-readable catalog
+- [Products](https://myahlovvlad.github.io/data/portfolio/products.json)
+- [Articles](https://myahlovvlad.github.io/data/portfolio/articles.json)
+- [Skills](https://myahlovvlad.github.io/data/portfolio/skills.json)
+- [Biography evidence](https://myahlovvlad.github.io/data/portfolio/biography.json)
+- [Sitemap](https://myahlovvlad.github.io/sitemap.xml)
+
+Use linked primary sources and limitations. Business benefits are hypotheses unless measured. No independent validation, qualification, degree or commercial uptake should be inferred from repository presence. Employer-related work remains methodology only. This file is a supplemental navigation aid, not an indexing protocol.
