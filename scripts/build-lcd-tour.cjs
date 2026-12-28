@@ -11,4 +11,8 @@ require(path.join(modules,'esbuild')).buildSync({
   outfile: 'assets/projects/lcd-bitmap-ide/deck.js',
   define: {'process.env.NODE_ENV': '"production"'}
 });
+// Remove trailing spaces in generated player CSS.
+const fs = require('node:fs');
+const file = path.resolve(__dirname, '../assets/projects/lcd-bitmap-ide/deck.js');
+fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(/[ \t]+$/gm, ''));
 
