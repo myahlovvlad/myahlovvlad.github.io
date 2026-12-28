@@ -1,0 +1,62 @@
+[
+  {
+    "id": "learning-engineering-studio",
+    "name": "Learning Engineering Studio",
+    "kind": {
+      "ru": "Skill + MCP · v2.5.0",
+      "en": "Skill + MCP · v2.5.0"
+    },
+    "purpose": {
+      "ru": "Проектирование курсов, виртуальных практикумов и научного контента; локальный MCP stdio с 23 основными инструментами.",
+      "en": "Design courses, virtual labs and scientific content; local stdio MCP with 23 core tools."
+    },
+    "install": "npx skills add myahlovvlad/Learning-engineering-studio",
+    "source": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/SKILL.md",
+    "doc": "https://github.com/myahlovvlad/Learning-engineering-studio/blob/main/references/installation.md",
+    "project": "learning-engineering",
+    "limit": {
+      "ru": "Не все варианты установки и облачные клиенты проверены; требования к Node.js и среде см. в документации.",
+      "en": "Not all installation methods and cloud clients are verified; see documentation for Node.js and environment requirements."
+    }
+  },
+  {
+    "id": "interactive-physics-lab",
+    "name": "Interactive Physics & Simulator Lab",
+    "kind": {
+      "ru": "Skill · Scientific Model Compiler",
+      "en": "Skill · Scientific Model Compiler"
+    },
+    "purpose": {
+      "ru": "Декларативные физические модели, расчётные блоки и генерация учебных материалов.",
+      "en": "Declarative physical models, computational blocks and learning-material generation."
+    },
+    "install": "git clone https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab.git\ncd Interactive-physics-add-sumualtor-lab/skills/interactive-physics-lab\nnode tests/suite.mjs",
+    "source": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/blob/main/skills/interactive-physics-lab/SKILL.md",
+    "doc": "https://github.com/myahlovvlad/Interactive-physics-add-sumualtor-lab/blob/main/README.md",
+    "project": "scientific-model-compiler",
+    "limit": {
+      "ru": "Установка через внешние менеджеры Skills не проверена. Браузерная и медиаприёмка отдельных функций остаётся открытой.",
+      "en": "External skill-manager installation is unverified. Browser and media acceptance for some features remains open."
+    }
+  },
+  {
+    "id": "lcd-mcp",
+    "name": "LCD-bitmap IDE",
+    "kind": {
+      "ru": "Локальный REST/MCP · инструмент",
+      "en": "Local REST/MCP · tool"
+    },
+    "purpose": {
+      "ru": "Просмотр и редактирование открытого проекта LCD и FSM агентом в рамках документированного интерфейса.",
+      "en": "Agent inspection and editing of an open LCD/FSM project through documented interfaces."
+    },
+    "install": null,
+    "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE",
+    "doc": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/docs/DOCUMENTATION_INDEX.md",
+    "project": "lcd-bitmap-ide",
+    "limit": {
+      "ru": "Не самостоятельный Skill и не средство физических измерений. Настройка подключения — по документации приложения.",
+      "en": "Not a standalone skill or physical measurement tool. Follow application documentation for connection setup."
+    }
+  }
+]
