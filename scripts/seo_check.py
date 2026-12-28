@@ -68,7 +68,7 @@ for page in KEY_PAGES:
     for lang in ("en", "ru"):
         if lang not in parser.alternates:
             errors.append(f"{page}: missing hreflang={lang}")
-    expected_lang = "ru" if str(page).startswith("ru/") else "en"
+    expected_lang = "ru" if page.as_posix().startswith("ru/") else "en"
     if parser.lang != expected_lang:
         errors.append(f"{page}: html lang={parser.lang!r}, expected {expected_lang!r}")
     if "data-en=" in text or "data-ru=" in text or "data-language=" in text:

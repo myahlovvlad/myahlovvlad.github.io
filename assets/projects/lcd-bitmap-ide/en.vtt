@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.820
+Why is ERR disabled in the main menu?
+
+00:00:05.820 --> 00:00:12.220
+Main Menu has no ERR transition. The button is disabled.
+
+00:00:12.220 --> 00:00:16.620
+I open the 128 × 64 main screen.
+
+00:00:16.620 --> 00:00:20.020
+I place a text element below the menu.
+
+00:00:20.020 --> 00:00:25.620
+RUN 01 will become a separate firmware asset.
+
+00:00:25.620 --> 00:00:29.920
+The graph has five states and four transitions.
+
+00:00:29.920 --> 00:00:33.020
+I select Error as the destination from Main Menu.
+
+00:00:33.020 --> 00:00:36.420
+I choose ERR as the trigger.
+
+00:00:36.420 --> 00:00:41.820
+I add the route. The graph now has five transitions.
+
+00:00:41.820 --> 00:00:45.920
+Back in Runtime, ERR is enabled.
+
+00:00:45.920 --> 00:00:52.120
+ERR opens Error. The log records the transition.
+
+00:00:52.120 --> 00:00:58.320
+ESC takes me back to Main Menu.
+
+00:00:58.320 --> 00:01:04.620
+Regression check: START still opens Measurement.
+
+00:01:04.620 --> 00:01:07.820
+I return to the RUN 01 element.
+
+00:01:07.820 --> 00:01:13.320
+I select C header for the text element.
+
+00:01:13.320 --> 00:01:17.820
+The 33 × 7 bitmap fits in a 33-byte uint8_t array.
+
+00:01:17.820 --> 00:01:19.560
+Tested in simulation only. No instrument was connected.
