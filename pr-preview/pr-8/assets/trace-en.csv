@@ -1,0 +1,4 @@
+﻿Type;Requirement;Test;Steps;Expected;Observed;Decision
+Training exercise;R-07;T-07A;Start R42 → Disconnect → Report;Release blocked;;
+Training exercise;R-07;T-07B;Start R42 → Confirm → Disconnect → Report;A17 / R42 · 0.482;;
+Training exercise;R-07;T-07C;Start R42 → R41 packet → Report;R41 rejected, release blocked;;

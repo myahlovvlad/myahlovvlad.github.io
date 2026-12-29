@@ -1,0 +1,64 @@
+.bench{--ink:var(--fg);--signal:var(--accent);--rule:var(--line);font-variant-numeric:tabular-nums}
+.bench .nav{flex-wrap:wrap}
+.bench .paper{max-width:920px;margin-inline:auto;font-size:clamp(17px,1.4vw,20px);line-height:1.65}
+.bench .paper>p,.bench .paper>section>p{max-width:69ch}
+.bench .paper h2,.bench .sheet h2{margin:1.8em 0 .55em;line-height:1.14;text-wrap:balance}
+.bench .paper p,.bench .sheet p{overflow-wrap:anywhere;text-wrap:pretty}
+.bench .paper .meta{font-size:14px;color:var(--secondary)}
+.bench .intro h1,.bench .sheet h1{text-wrap:balance;font-size:clamp(36px,5vw,78px);max-width:25ch;line-height:1.06}
+.bench .sheet{padding:clamp(30px,5vw,84px) 0;max-width:1060px;margin:auto}
+.bench .sheet>p{max-width:68ch;font-size:clamp(17px,1.6vw,21px)}
+.bench .ledger{margin:32px 0;overflow:auto;border-top:2px solid var(--fg)}
+.bench .ledger table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.bench .ledger th,.bench .ledger td{text-align:left;padding:14px 12px;vertical-align:top;border-bottom:1px solid var(--line);min-width:122px}
+.bench .ledger th{font:600 14px/1.4 var(--mono);color:var(--secondary);background:var(--surface)}
+.bench .ledger tr:hover{background:var(--hover)}
+.bench .process{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:32px 0;counter-reset:stage;border-top:1px solid var(--line)}
+.bench .process li{flex:1 1 150px;padding:16px 16px 16px 0;margin:0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.35}
+.bench .process li:before{counter-increment:stage;content:counter(stage,decimal-leading-zero) "  →";display:block;color:var(--accent);font:14px var(--mono);margin-bottom:10px}
+.bench .process li:last-child:before{content:counter(stage,decimal-leading-zero) "  /"}
+.bench .plot{margin:30px 0;padding:20px 0;border-block:1px solid var(--line);color:var(--fg)}
+.bench .plot svg{width:100%;display:block;max-width:820px;margin:auto;overflow:visible;font:17px var(--mono)}
+.bench .plot figcaption{font-size:15px;line-height:1.5;max-width:75ch;color:var(--secondary)}
+.bench .plot input{accent-color:var(--accent);width:min(100%,370px);vertical-align:middle;min-height:44px}
+.bench .plot output{display:block;font:600 17px/1.5 var(--mono)}
+.bench .index-list{border-top:1px solid var(--line);margin-block:32px}
+.bench .proof{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:clamp(20px,4vw,60px);border-bottom:1px solid var(--line);padding:32px 0}
+.bench .proof>*{min-width:0}
+.bench .proof h2{margin:0 0 12px}
+.bench .proof img{width:100%;height:auto}
+.bench .proof p{line-height:1.55}
+.bench .proof .plot{margin:0;border:0}
+.bench .proof a,.bench .sheet a{overflow-wrap:anywhere}
+.bench .bench-links{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin:18px 0}
+.bench .bench-links a{display:inline-flex;align-items:center;min-height:44px;border-bottom:1px solid var(--accent);text-decoration:none}
+.bench .bench-links a:hover{color:var(--accent)}
+.bench .trace{stroke-dasharray:1;stroke-dashoffset:0}
+@media(prefers-reduced-motion:no-preference){
+.bench .running .trace{animation:drawLine 1.2s cubic-bezier(.3,.7,.35,1) both}
+.bench .running.process li{animation:stageIn .4s ease-out both;animation-delay:calc(var(--n)*110ms)}
+.bench .running.proof{animation:stageIn .48s ease-out both}
+@keyframes drawLine{from{stroke-dashoffset:1}}
+@keyframes stageIn{from{opacity:0;transform:translateY(12px)}}
+}
+@media(max-width:760px){.bench .proof{grid-template-columns:1fr}.bench .ledger table{font-size:15px}.bench .process li{flex-basis:48%}.bench .plot svg{font-size:20px}.bench .ledger th,.bench .ledger td{min-width:100px;padding:10px 6px}.bench .sheet h1{overflow-wrap:anywhere}}
+
+.bench [data-run] button{font:inherit;font-size:16px;color:inherit;background:var(--surface);border:1px solid var(--control);min-height:44px;padding:8px 13px;cursor:pointer}.bench [data-run] button:disabled{opacity:.5;cursor:default}.bench [data-run] button:enabled:hover{border-color:var(--accent)}.bench [role=status]{font-weight:600;color:var(--accent)}
+.bench .decision{margin:20px 0}.bench .decision svg text{font-weight:500}.bench .decision .selected rect{fill:var(--accent);stroke:var(--accent)}.bench .decision .selected text{fill:var(--accent-text)}.bench .decision path.selected{stroke:var(--accent);stroke-width:4}.bench .decision figcaption{margin:16px auto}.bench [data-run] .actions{margin-top:24px}.bench [data-run] [role=status]{min-height:3em}@media(prefers-reduced-motion:no-preference){.decision path.selected{stroke-dasharray:1;animation:drawLine .38s ease-out both}}
+.bench #roles{scroll-margin-top:70px}
+.bench .portfolio-hero h1{font-size:clamp(36px,4.2vw,70px);line-height:1.06;text-wrap:balance}
+.bench .role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(26px,5vw,78px);margin-top:30px}
+.bench .role-grid article{display:flex;flex-direction:column;padding-block:26px 14px;border-top:1px solid var(--line);scroll-margin-top:80px}
+.bench .role-grid h3{font-size:clamp(23px,2vw,33px);line-height:1.12;margin:0;text-wrap:balance}
+.bench .role-grid p{max-width:58ch;line-height:1.55;margin:14px 0}
+.bench .role-grid .bench-links{margin:auto 0 0;gap:6px 18px}
+.bench .role-grid a{font-size:16px}
+@media(max-width:750px){.bench .role-grid{grid-template-columns:1fr}.bench .portfolio-hero h1{font-size:clamp(28px,8.3vw,40px)}}
+
+/* One visual system for engineering and editorial pages, with explicit user theme choice. */
+.bench .intro h1,.bench .sheet h1,.bench.editorial .entry h2,.bench .paper h2{font-family:var(--display);font-weight:600}
+.bench .nav{gap:4px 16px}
+.bench .nav a{white-space:normal}
+.bench .nav a[href$="/collaboration/"]{font-weight:600;color:var(--accent)}
+.bench .hero h1{font-size:clamp(36px,5vw,72px);text-transform:none;overflow-wrap:anywhere;line-height:1.04}
+@media(max-width:600px){.bench .head{gap:8px}.bench .nav{gap:0 12px}.bench .nav a{font-size:14px}.bench .actions a{max-width:100%;white-space:normal}.bench .intro h1{overflow-wrap:anywhere}}
