@@ -178,21 +178,21 @@
     "id": "site-hub",
     "route": "/projects/site-hub.html",
     "name": "Site Hub",
-    "repository": "https://github.com/myahlovvlad/site-hub",
+    "repository": null,
     "branch": "main",
     "status": {
-      "ru": "Публичный хаб",
-      "en": "Public hub"
+      "ru": "Доступ не подтверждён",
+      "en": "Availability unverified"
     },
     "description": {
       "ru": "Личный каталог инструментов сборки сайтов и визуальных референсов.",
       "en": "Personal collection of site-building tools and visual references."
     },
     "documentation": {
-      "ru": "https://github.com/myahlovvlad/site-hub/blob/main/README.md",
-      "en": "https://github.com/myahlovvlad/site-hub/blob/main/README.md"
+      "ru": null,
+      "en": null
     },
-    "sourceZip": "https://github.com/myahlovvlad/site-hub/archive/refs/heads/main.zip",
+    "sourceZip": null,
     "demo": "/projects/site-hub.html#demo",
     "limitations": {
       "ru": "Личный справочный хаб, не универсальная платформа разработки.",
