@@ -7,7 +7,8 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://myahlovvlad.github.io"
-ROUTES = ("evidence/", "articles/sdlc-ai.html", "cases/uvvis-oq.html", "projects/run-integrity.html")
+ROUTES = ("evidence/", "articles/sdlc-ai.html", "cases/uvvis-oq.html",
+          "cases/pharmacopoeia-uvvis.html", "projects/run-integrity.html")
 
 
 class Page(HTMLParser):
@@ -47,7 +48,10 @@ def check():
                 link = urlsplit(urljoin(prefix + route, href))
                 if not link.netloc and not link.scheme:
                     assert (ROOT / link.path.lstrip("/")).exists(), (path, href)
-        assert prefix + "evidence/" in Page(folder / "index.html").links
+        home = Page(folder / "index.html")
+        assert prefix + "evidence/" in home.links
+        assert "#roles" in home.links
+        assert prefix + "cases/pharmacopoeia-uvvis.html" in home.links
         assert prefix + ROUTES[-1] in Page(folder / "projects/index.html").links
         with (ROOT / "assets" / f"trace-{lang}.csv").open(encoding="utf-8-sig", newline="") as stream:
             header, *rows = csv.reader(stream, delimiter=";")

@@ -45,3 +45,12 @@
 
 .bench [data-run] button{font:inherit;font-size:16px;color:inherit;background:var(--surface);border:1px solid var(--control);min-height:44px;padding:8px 13px;cursor:pointer}.bench [data-run] button:disabled{opacity:.5;cursor:default}.bench [data-run] button:enabled:hover{border-color:var(--accent)}.bench [role=status]{font-weight:600;color:var(--accent)}
 .bench .decision{margin:20px 0}.bench .decision svg text{font-weight:500}.bench .decision .selected rect{fill:var(--accent);stroke:var(--accent)}.bench .decision .selected text{fill:var(--accent-text)}.bench .decision path.selected{stroke:var(--accent);stroke-width:4}.bench .decision figcaption{margin:16px auto}.bench [data-run] .actions{margin-top:24px}.bench [data-run] [role=status]{min-height:3em}@media(prefers-reduced-motion:no-preference){.decision path.selected{stroke-dasharray:1;animation:drawLine .38s ease-out both}}
+.bench #roles{scroll-margin-top:70px}
+.bench .portfolio-hero h1{font-size:clamp(36px,4.2vw,70px);line-height:1.06;text-wrap:balance}
+.bench .role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(26px,5vw,78px);margin-top:30px}
+.bench .role-grid article{display:flex;flex-direction:column;padding-block:26px 14px;border-top:1px solid var(--line);scroll-margin-top:80px}
+.bench .role-grid h3{font-size:clamp(23px,2vw,33px);line-height:1.12;margin:0;text-wrap:balance}
+.bench .role-grid p{max-width:58ch;line-height:1.55;margin:14px 0}
+.bench .role-grid .bench-links{margin:auto 0 0;gap:6px 18px}
+.bench .role-grid a{font-size:16px}
+@media(max-width:750px){.bench .role-grid{grid-template-columns:1fr}.bench .portfolio-hero h1{font-size:clamp(28px,8.3vw,40px)}}
