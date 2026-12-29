@@ -54,3 +54,11 @@
 .bench .role-grid .bench-links{margin:auto 0 0;gap:6px 18px}
 .bench .role-grid a{font-size:16px}
 @media(max-width:750px){.bench .role-grid{grid-template-columns:1fr}.bench .portfolio-hero h1{font-size:clamp(28px,8.3vw,40px)}}
+
+/* One visual system for engineering and editorial pages, with explicit user theme choice. */
+.bench .intro h1,.bench .sheet h1,.bench.editorial .entry h2,.bench .paper h2{font-family:var(--display);font-weight:600}
+.bench .nav{gap:4px 16px}
+.bench .nav a{white-space:normal}
+.bench .nav a[href$="/collaboration/"]{font-weight:600;color:var(--accent)}
+.bench .hero h1{font-size:clamp(36px,5vw,72px);text-transform:none;overflow-wrap:anywhere;line-height:1.04}
+@media(max-width:600px){.bench .head{gap:8px}.bench .nav{gap:0 12px}.bench .nav a{font-size:14px}.bench .actions a{max-width:100%;white-space:normal}.bench .intro h1{overflow-wrap:anywhere}}
