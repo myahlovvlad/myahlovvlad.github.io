@@ -34,3 +34,15 @@
 - [Sitemap](https://myahlovvlad.github.io/sitemap.xml)
 
 Use linked primary sources and limitations. Business benefits are hypotheses unless measured. No independent validation, qualification, degree or commercial uptake should be inferred from repository presence. Employer-related work remains methodology only. This file is a supplemental navigation aid, not an indexing protocol.
+
+## Evidence and qualification / Инженерные работы
+
+- Evidence gallery · Витрина доказательств: [English](https://myahlovvlad.github.io/evidence/) / [Русский](https://myahlovvlad.github.io/ru/evidence/)
+- UV–Vis testing · Испытания по ГФ РФ XV: [English](https://myahlovvlad.github.io/cases/pharmacopoeia-uvvis.html) / [Русский](https://myahlovvlad.github.io/ru/cases/pharmacopoeia-uvvis.html)
+- Qualification playbook · Практика OQ: [English](https://myahlovvlad.github.io/articles/qualification-playbook.html) / [Русский](https://myahlovvlad.github.io/ru/articles/qualification-playbook.html)
+- Test design · Программа испытаний: [English](https://myahlovvlad.github.io/articles/test-program.html) / [Русский](https://myahlovvlad.github.io/ru/articles/test-program.html)
+- SDLC and AI · Жизненный цикл ПО: [English](https://myahlovvlad.github.io/articles/sdlc-ai.html) / [Русский](https://myahlovvlad.github.io/ru/articles/sdlc-ai.html)
+- Record integrity simulator · Учебный стенд: [English](https://myahlovvlad.github.io/projects/run-integrity.html) / [Русский](https://myahlovvlad.github.io/ru/projects/run-integrity.html)
+
+The qualification playbook uses anonymised measurements. The interactive CSV and spectral examples are simulations.
+В практическом разборе OQ приведены обезличенные измерения. Стенд CSV и интерактивный спектр используют модельные данные.

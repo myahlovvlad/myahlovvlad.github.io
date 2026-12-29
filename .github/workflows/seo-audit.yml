@@ -29,3 +29,5 @@ jobs:
         run: |
           python scripts/seo_check.py
           python scripts/seo_geo.py
+          python scripts/search_check.py
+          python scripts/check_evidence.py

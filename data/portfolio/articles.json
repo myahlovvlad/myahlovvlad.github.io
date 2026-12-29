@@ -303,5 +303,53 @@
     "source": "https://github.com/myahlovvlad/LCD-bitmap-IDE/blob/main/README.md",
     "status": "editorial overview",
     "date": "2026-12-13"
+  },
+  {
+    "id": "LOG-018",
+    "route": "/articles/sdlc-ai.html",
+    "category": "method",
+    "project": null,
+    "title": {
+      "en": "How a team builds instrument software with AI",
+      "ru": "Как команда разрабатывает приборное ПО с AI"
+    },
+    "summary": {
+      "en": "If an instrument disconnects, can the last reading go into the report?",
+      "ru": "Если связь с прибором оборвалась, можно ли включить последнее число в отчёт?"
+    },
+    "status": "existing essay",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "LOG-019",
+    "route": "/articles/test-program.html",
+    "category": "method",
+    "project": null,
+    "title": {
+      "en": "How I design a test plan and procedure",
+      "ru": "Как я составляю программу и методику испытаний"
+    },
+    "summary": {
+      "en": "The plan defines what to test and why. The procedure tells another analyst how to repeat the test and obtain comparable results.",
+      "ru": "Программа определяет, что проверять и зачем. Методика объясняет, как другой специалист сможет повторить проверку и получить сопоставимый результат."
+    },
+    "status": "existing essay",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "LOG-020",
+    "route": "/articles/qualification-playbook.html",
+    "category": "method",
+    "project": null,
+    "title": {
+      "en": "My spectrophotometer qualification playbook",
+      "ru": "Как я провожу квалификацию спектрофотометра"
+    },
+    "summary": {
+      "en": "From the laboratory question to a decision on two real measurement series. The data are anonymised.",
+      "ru": "Разбираю путь от задачи лаборатории до решения по двум реальным сериям измерений. Данные обезличены."
+    },
+    "status": "existing essay",
+    "date": "2026-12-29"
   }
 ]
