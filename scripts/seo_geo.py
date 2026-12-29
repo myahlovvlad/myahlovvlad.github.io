@@ -106,9 +106,7 @@ def enrich():
         for ref in page.links:
             target = urlsplit(urljoin(u, ref))
             if target.netloc == urlsplit(BASE).netloc and target.path and not route_file(target.path).is_file():
-                # Separate hosted GitHub Pages project, not this repository.
-                if target.path.rstrip("/") not in ("/site-hub", "/ARAL-ver-3"):
-                    errors.append("Missing internal resource " + r + " -> " + ref)
+                errors.append("Missing internal resource " + r + " -> " + ref)
         title, desc = page.title.strip(), page.meta.get("description", "")
         author = {"@type": "Person", "@id": PERSON, "name": "Vlad Myahlov", "alternateName": "Влад Мяхлов",
                   "knowsAbout": ["Scientific software", "UV–Vis spectrophotometry", "Embedded HMI", "Software verification"],

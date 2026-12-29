@@ -46,7 +46,7 @@ def local_target(page: Path, ref: str) -> Path | None:
     parsed = urlparse(ref)
     if parsed.scheme or parsed.netloc or ref.startswith("data:"):
         return None
-    target = (ROOT / page.parent / parsed.path).resolve()
+    target = (ROOT / parsed.path.lstrip("/") if parsed.path.startswith("/") else ROOT / page.parent / parsed.path).resolve()
     try:
         target.relative_to(ROOT.resolve())
     except ValueError:
