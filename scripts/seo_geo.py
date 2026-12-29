@@ -136,7 +136,9 @@ def enrich():
         elif orig in prods:
             a = prods[orig]
             project = {"@type": "SoftwareSourceCode", "@id": u + "#project", "name": a["name"],
-                       "description": a["description"][lang], "url": u, "codeRepository": a["repository"]}
+                       "description": a["description"][lang], "url": u}
+            if a.get("repository"):
+                project["codeRepository"] = a["repository"]
             if a["id"] == "lcd-bitmap-ide":
                 project["version"] = "0.1.21"
             graph.append(project)
