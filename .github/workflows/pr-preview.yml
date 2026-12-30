@@ -2,7 +2,7 @@ name: Publish PR preview
 
 on:
   pull_request:
-    types: [opened, reopened, synchronize, closed]
+    types: [labeled, unlabeled, synchronize, closed]
 
 permissions:
   contents: write
@@ -18,7 +18,7 @@ env:
 
 jobs:
   publish:
-    if: github.event.action != 'closed' && github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event.action == 'labeled' && github.event.label.name == 'public-preview-approved' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - name: Checkout publishing branch
@@ -44,13 +44,37 @@ jobs:
           rm -rf "$target"
           mkdir -p "$target"
 
-          rsync -a --delete \
-            --exclude='.git/' \
-            --exclude='.github/' \
-            --exclude='docs/' \
-            --exclude='source-material/' \
-            --exclude='pr-preview/' \
-            preview-source/ "$target"/
+          # Explicit public site allowlist. This is a secondary guard; review every
+          # file and asset before labeling the exact PR revision.
+          python3 - <<'PY'
+          from pathlib import Path
+          import os
+          import shutil
+          
+          src = Path("preview-source")
+          dst = Path("site") / os.environ["PREVIEW_ROOT"] / ("pr-" + os.environ["PR_NUMBER"])
+          root_files = {"index.html", "404.html", "styles.css", "script.js", "site.webmanifest", "robots.txt", "sitemap.xml", "sitemap-images.xml"}
+          site_dirs = {"about", "articles", "assets", "cases", "collaboration", "design-system", "lab", "projects", "research", "ru", "skills", "writing"}
+          extensions = {".html", ".css", ".js", ".mjs", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif", ".ico", ".gif", ".woff", ".woff2", ".mp4", ".webm", ".vtt", ".glb", ".gltf"}
+          for root, dirs, filenames in os.walk(src, followlinks=False):
+              root_path = Path(root)
+              dirs[:] = [d for d in dirs if not d.startswith(".") and not (root_path / d).is_symlink()]
+              for name in filenames:
+                  path = root_path / name
+                  rel = path.relative_to(src)
+                  if path.is_symlink() or any(part.startswith(".") for part in rel.parts):
+                      continue
+                  permitted = (
+                      (len(rel.parts) == 1 and name in root_files)
+                      or (rel.parts[0] in site_dirs and path.suffix.lower() in extensions)
+                      or (len(rel.parts) >= 3 and rel.parts[:2] == ("data", "portfolio") and path.suffix.lower() == ".json")
+                  )
+                  if permitted:
+                      out = dst / rel
+                      out.parent.mkdir(parents=True, exist_ok=True)
+                      shutil.copyfile(path, out)
+          assert (dst / "index.html").is_file(), "No approved site entrypoint staged"
+          PY
 
           touch "$target/.nojekyll"
 
@@ -92,7 +116,7 @@ jobs:
 
           Revision: \`${COMMIT_SHA}\`
 
-          The preview updates on every commit to this PR and is removed when the PR is closed."
+          Published only after explicit approval of this revision. A new commit, approval-label removal, or PR closure removes the preview. Re-review and re-apply the approval label for another revision."
 
           api="https://api.github.com/repos/${REPOSITORY}/issues/${PR_NUMBER}/comments"
           comments="$(curl -fsSL \
@@ -120,7 +144,7 @@ jobs:
           fi
 
   cleanup:
-    if: github.event.action == 'closed'
+    if: github.event.action == 'closed' || github.event.action == 'synchronize' || (github.event.action == 'unlabeled' && github.event.label.name == 'public-preview-approved')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout publishing branch
@@ -170,7 +194,7 @@ jobs:
             body="${marker}
             ### Landing preview
 
-            Preview removed because this PR is closed."
+            Preview removed. Explicit approval of the current revision is required before publishing again."
             payload="$(jq -n --arg body "$body" '{body: $body}')"
             curl -fsSL -X PATCH \
               -H "Authorization: Bearer ${GH_TOKEN}" \
